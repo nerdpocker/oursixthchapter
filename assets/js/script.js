@@ -37,9 +37,7 @@ const pengirim = "Favorite Person"
 
 const pesan = `Happy 6th monthsary sayang 🤍
 
-Six months with you, and I still find countless reasons to fall in love with you every day. Thank you for being part of my life, for every little moment, and for choosing to stay by my side. I hope this is just the beginning of many beautiful chapters we'll share together. I love you, always. 🤍
-
-Here's to us, kesayangan mamas.`
+Six months with you, and I still find countless reasons to fall in love with you every day. Thank you for being part of my life, for every little moment, and for choosing to stay by my side. I hope this is just the beginning of many beautiful chapters we'll share together. I love you, always. Here's to us, kesayangan mamas ♡`
 
 if (pengirim) {
   nama.innerHTML = pengirim
