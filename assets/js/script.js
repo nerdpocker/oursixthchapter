@@ -33,7 +33,7 @@ jam.innerHTML = `${hour}:${minutes}`
 // ISI PESAN
 // ================================
 
-const pengirim = "Favorite Person" ♡
+const pengirim = "Favorite Person" 
 
 const pesan = `Happy 6th monthsary sayang 🤍
 
